@@ -92,8 +92,7 @@ export default function Home() {
       </Section>
 
       <Section id="new" eyebrow="Just dropped" title="New arrivals">
-        <ProductRow state={newest} emptyTitle="New pieces are on the way" text="Add products from the admin dashboard (Stage 4) or directly in Supabase." />
-      </Section>
+<ProductRow state={newest} emptyTitle="New pieces are on the way" />      </Section>
 
       {showBest && (
         <Section id="best" eyebrow="Most wanted" title="Best sellers">
